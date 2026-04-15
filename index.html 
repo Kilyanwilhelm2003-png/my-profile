@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Kilyan - Ma page de profil</title>
+    <meta charset="utf-8">
+    <meta name="description" content="Page de profil de Kilyan">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <div class="container">
+
+      <!-- CARD 1 - Introduction -->
+      <div class="card-white text-center">
+        <h1>Salut, moi c'est Kilyan 👋</h1>
+        <img src="https://i.pravatar.cc/150" alt="Ma photo de profil" class="img-circle">
+        <p>Je suis étudiant en management à ICN Business School et j'adore coder maintenant !</p>
+        <a href="https://www.lewagon.com" target="_blank" class="btn-red">Mon école de code préférée</a>
+      </div>
+
+      <!-- CARD 2 - Passions -->
+      <div class="card-white">
+        <h2>Mes passions</h2>
+        <p>J'adore le sport, la musique et les nouvelles technologies.</p>
+      </div>
+
+      <!-- CARD 3 - Projets -->
+      <div class="card-white">
+        <h2>Mes projets</h2>
+        <p>Je travaille sur un projet e-commerce dans la niche des accessoires pour animaux.</p>
+      </div>
+
+      <!-- CARD 4 - Ambitions -->
+      <div class="card-white">
+        <h2>Mes ambitions</h2>
+        <p>Devenir entrepreneur et lancer mes propres projets digitaux.</p>
+      </div>
+
+      <!-- CARD 5 - Réseaux sociaux -->
+      <div class="card-white text-center">
+        <ul class="list-inline">
+          <li>
+            <a href="#" target="_blank">
+              <i class="fab fa-facebook-f"></i> Facebook
+            </a>
+          </li>
+          <li>
+            <a href="#" target="_blank">
+              <i class="fab fa-linkedin-in"></i> LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href="#" target="_blank">
+              <i class="fab fa-instagram"></i> Instagram
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+  </body>
+</html>
